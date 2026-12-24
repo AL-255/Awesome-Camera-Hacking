@@ -23,3 +23,7 @@ A curated list of awesome camera hacking projects: Hardware and Protocol Analysi
 - [Simeon Pilgrim](https://simeonpilgrim.com/blog/) Nikon Firmware Hacker
 
 - [The Landingfield](https://landingfield.wordpress.com/) Reverse Engineering of some modern CMOS sensors
+
+## Resources
+
+- [CamFirmware](https://camfirmware.com) - Free index of camera firmware, hacks and custom firmware for 443 models across 16 brands, with official and community versions per model.
